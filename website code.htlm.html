@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Website with Items & Contact</title>
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; background:#f4f4f9; color:#333; line-height:1.6;}
+    header { background:#4a90e2; color:white; padding:1rem; text-align:center;}
+    nav a { color:white; margin:0 10px; text-decoration:none;}
+    nav a:hover { text-decoration:underline;}
+    .container { max-width:900px; margin:auto; padding:1rem;}
+    .hero { background:#e2e8f0; padding:2rem; margin:1rem 0; border-radius:8px; text-align:center;}
+    .features, .items-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin:2rem 0;}
+    .feature, .item { background:white; padding:1rem; border:1px solid #ddd; border-radius:8px; text-align:center;}
+    .item img { max-width:100%; border-radius:5px;}
+    .item button { margin-top:10px; padding:0.5rem 1rem; background:#4a90e2; border:none; color:white; border-radius:5px; cursor:pointer;}
+    .item button:hover { background:#357ab8;}
+    form { display:flex; flex-direction:column; gap:0.5rem;}
+    input, textarea, button { padding:0.7rem; border:1px solid #ccc; border-radius:5px;}
+    button.submit { background:#4a90e2; color:white; border:none; cursor:pointer;}
+    button.submit:hover { background:#357ab8;}
+    footer { text-align:center; margin:2rem 0; color:#666; font-size:0.9rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DreamLayer 3D Printing</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#items">Items</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <h2></h2>
+      <p>DreamLayer 3D Printing offers innovative solutions transforming ideas into tangible realities. With cutting-edge technology and customizable options, we empower creators, engineers, and designers to bring their visions to life across industries.</p>
+    </section>
+
+    <section id="features" class="features">
+      <div class="feature">
+        <h3>Innovative</h3>
+        <p>3D printing drives innovation in industries like aerospace, healthcare, and consumer products through rapid prototyping and complex designs.</p>
+      </div>
+      <div class="feature">
+        <h3>Customizable</h3>
+        <p>Its ability to create customized parts and products is valuable for personalized medicine, bespoke fashion, and tailored components.</p>
+      </div>
+      <div class="feature">
+        <h3>Technology advancements</h3>
+        <p>Evolving materials and printer capabilities expand 3D printing's applicability.</p>
+      </div>
+    </section>
+
+    <section id="items">
+      <h2>Our Items</h2>
+      <div class="items-grid">
+        <div class="item">
+          <img src="https://via.placeholder.com/200" alt="Item 1">
+          <h3>Item 1</h3>
+          <p>A short description of the item.</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="item">
+          <img src="https://via.placeholder.com/200" alt="Item 2">
+          <h3>Item 2</h3>
+          <p>Another description here.</p>
+          <button>Add to Cart</button>
+        </div>
+        <div class="item">
+          <img src="https://via.placeholder.com/200" alt="Item 3">
+          <h3>Item 3</h3>
+          <p>Something about this item.</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>"We craft exquisite 3D models and produce premium, high-performance battery packs."</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <!-- Replace YOUR_FORM_ID with your Formspree ID -->
+      <form action="https://formspree.io/f/mrbygwgb" method="POST">
+        <input type="text" name="Avneet singh " placeholder="Your Name" required>
+        <input type="email" name="avneetsingh0026@gmail.com" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
